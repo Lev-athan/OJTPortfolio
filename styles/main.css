@@ -1,0 +1,10 @@
+html, body {
+    margin: 0;
+    width: 100%;
+    /* overflow-x: hidden; Prevents accidental horizontal scrolling */
+
+    overflow-x: clip;
+
+    background-color: #E8E8E8;
+    transition: background-color 0.1s ease-out;
+}

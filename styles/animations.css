@@ -1,0 +1,11 @@
+@keyframes rotate {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+.reel {
+  animation: rotate 1s linear;
+  animation-timeline: view();
+  animation-range: entry 0% exit 100%;
+}

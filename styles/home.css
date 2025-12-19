@@ -1,0 +1,32 @@
+.home-tagline{
+    /* background-color: #b9eb07; */
+    padding: 0 5rem;
+}
+
+.home-header {
+    letter-spacing: 10px;
+    font-weight: normal;
+    font-size: 3.5rem;
+    margin: .25rem;
+    /* margin: 10px 0; */
+}
+
+#home {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.icon-container {
+    margin: 20vh 0 2.5rem 0;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.icon-container img {
+    height: 40px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}

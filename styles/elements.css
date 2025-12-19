@@ -1,0 +1,174 @@
+.navbar {
+    /* background-color: #333; */
+    display: flex;
+    justify-content: space-between; 
+    padding: 2rem 2.5rem;
+}
+
+.nav-brand {
+    font-size: 1rem;
+    font-weight: normal;
+    letter-spacing: 5px;
+    color: #333;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li {
+    display: flex;
+    align-items: center;
+}
+
+/* Adds the pipe after every item except the last one */
+.navbar li:not(:last-child)::after {
+    content: "|";
+    margin: 0 25px; /* Adjusts spacing around the pipe */
+/*    color: #ccc;     Lightens the pipe color */
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    /* 1.2rem is roughly 19px-20px. Adjust as needed. */
+    font-size: 1.2rem; 
+    /* Optional: helps make the text more readable */
+    font-weight: 500; 
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+}
+
+/* Optional: Add a hover effect since it's a portfolio */
+.navbar a:hover {
+    color: #007bff;
+    letter-spacing: 3px;
+}
+
+/* ----------------------------- */
+
+.trademark {
+    text-align: center;
+    font-size: 1rem;
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: #000000;
+    margin-top: 20px;
+}
+
+.footer {
+    height: 65vh; /* Adjust height as needed */
+    background-color: #000000; /* Light gray background */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 100px; /* Space above the footer */
+
+    padding: 5rem 5rem; /* Padding inside the footer */
+}
+
+.footer-header {
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.footer-title {
+
+}
+
+.footer-title h1 {
+    color: #ffffff; /* Dark text color */
+    font-size: 2rem; /* Large font size */
+    font-weight: normal;
+    letter-spacing: 5px;
+    margin: 0;
+}
+
+.footer-title h3 {
+    color: #ffffff; /* Dark text color */
+    font-size: 1rem; /* Large font size */
+    font-weight: normal;
+    letter-spacing: 5px;
+    margin: 15px 0;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 2rem; /* Space above the bottom section */
+}
+
+.footer-tagline p {
+    color: #ffffff; /* Dark text color */
+    font-size: 1.2rem; /* Medium font size */
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.portfolio-time p{
+    color: #ffffff; /* Dark text color */
+    font-size: 1.2rem; /* Small font size */
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+.social-media-icons ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.social-media-icons li {
+    display: flex;
+    align-items: center;
+}
+
+/* Adds the pipe after every item except the last one */
+.social-media-icons li:not(:last-child)::after {
+    content: "|";
+    margin: 0 25px; /* Adjusts spacing around the pipe */
+   color: #ffffff;  
+}
+
+.social-media-icons a {
+    text-decoration: none;
+    color: #ffffff;
+    /* 1.2rem is roughly 19px-20px. Adjust as needed. */
+    font-size: 1.2rem; 
+    /* Optional: helps make the text more readable */
+    font-weight: 500; 
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+}
+
+/* Optional: Add a hover effect since it's a portfolio */
+.social-media-icons a:hover {
+    color: #007bff;
+    letter-spacing: 3px;
+}
+
+
+
+.icon-container img {
+    opacity: 1;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.icon-container img:hover {
+    opacity: 0.7;
+    transform: translateY(-10px);
+}
