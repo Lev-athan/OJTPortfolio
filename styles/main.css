@@ -8,3 +8,47 @@ html, body {
     background-color: #E8E8E8;
     transition: background-color 0.1s ease-out;
 }
+
+@font-face {
+    font-family: 'Helvetica Neue';
+    src: url(../assets/Fonts/Helvetica/HelveticaNeue-Medium.otf);
+}
+
+@font-face {
+    font-family: 'Helvetica Neue Condensed';
+    src: url(../assets/Fonts/Helvetica/HelveticaNeue-Condensed.otf);
+}
+
+body {
+    transition: background-color 0.2s ease-out;
+    /* Optional: Ensure text color flips so it's readable */
+}
+
+/* Add this to sections where background is dark to keep text visible */
+#about, #experiences, #tasks, #contact {
+    color: #e8e8e8;
+}
+
+
+
+/* ========== RESPONSIVE STYLES ========== */
+ 
+/* Tablet */
+@media screen and (max-width: 1024px) {
+    html {
+        font-size: 15px;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+    html {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    html {
+        font-size: 13px;
+    }
+}

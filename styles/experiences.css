@@ -9,6 +9,7 @@
     display: flex;
     justify-content: space-between;
     align-items: start;
+    color: #333333;
 }
 
 .ojt-title h1 {
@@ -43,6 +44,8 @@
     letter-spacing: 5px;
     font-weight: normal;
     margin: 0;
+    color: #333333;
+
 }
 
 .text-detail-1 h1 {
@@ -50,6 +53,8 @@
     letter-spacing: 5px;
     font-weight: normal;
     margin: 0;
+    color: #333333;
+
 }
 
 .text-detail-2 {
@@ -66,6 +71,9 @@
     letter-spacing: 5px;
     font-weight: normal;
     margin: 0;
+
+    color: #333333;
+
 }
 
 .text-detail-2 h1 {
@@ -73,6 +81,9 @@
     letter-spacing: 5px;
     font-weight: normal;
     margin: 0;
+
+    color: #333333;
+
 }
 
 .background_reel_1 {
@@ -247,6 +258,7 @@
     z-index: 2;
 }
 
+
 /* Parallax Container */
 .parallax-container {
     position: relative;
@@ -321,4 +333,162 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+}
+
+/* ========== RESPONSIVE EXPERIENCES ========== */
+
+@media screen and (max-width: 1024px) {
+    .ojt-details {
+        padding: 5rem 3rem;
+    }
+    
+    .reel-container {
+        padding: 3rem 4rem;
+        height: 150vh;
+    }
+    
+    .reel-image {
+        width: 45vw;
+    }
+    
+    .text-detail-1,
+    .text-detail-2 {
+        padding: 0 3rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .ojt-details {
+        padding: 3rem 2rem;
+    }
+    
+    .ojt-title {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .ojt-title h1 {
+        font-size: 1.5rem;
+        letter-spacing: 4px;
+    }
+    
+    #company-name {
+        width: 100%;
+    }
+    
+    .ojt-description p {
+        font-size: 1rem;
+        letter-spacing: 1.5px;
+    }
+    
+    .reel-container {
+        padding: 2rem;
+        height: auto;
+        min-height: 100vh;
+    }
+    
+    .reel-wrap {
+        flex-direction: column;
+        gap: 2rem;
+    }
+    
+    .reel-image {
+        width: 80vw;
+    }
+    
+    .reel-text {
+        width: 80vw;
+        margin-left: 0;
+    }
+    
+    .reel-text h1 {
+        font-size: 1.5rem;
+        letter-spacing: 0.5rem;
+    }
+    
+    .text-detail-1,
+    .text-detail-2 {
+        padding: 0 2rem;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .text-detail-1 h1,
+    .text-detail-2 h1 {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+    
+    .text-detail-1 h3,
+    .text-detail-2 h3 {
+        font-size: 1rem;
+    }
+    
+    .film_reel_1,
+    .film_reel_2 {
+        margin: 3rem 0;
+    }
+    
+    .film_reel_1 img,
+    .film_reel_2 img {
+        width: 40%;
+    }
+    
+    .parallax-container {
+        min-height: 150vh;
+    }
+    
+    .camera-container {
+        padding: 3rem 2rem;
+        height: auto;
+        min-height: 80vh;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .ojt-details {
+        padding: 2rem 1.5rem;
+    }
+    
+    .ojt-title h1 {
+        font-size: 1.25rem;
+        letter-spacing: 3px;
+    }
+    
+    .ojt-description p {
+        font-size: 0.95rem;
+    }
+    
+    .reel-container {
+        padding: 1.5rem;
+    }
+    
+    .reel-image {
+        width: 90vw;
+    }
+    
+    .reel-text {
+        width: 90vw;
+    }
+    
+    .reel-text h1 {
+        font-size: 1.25rem;
+        letter-spacing: 0.3rem;
+    }
+    
+    .text-detail-1,
+    .text-detail-2 {
+        padding: 0 1.5rem;
+    }
+    
+    .text-detail-1 h1,
+    .text-detail-2 h1 {
+        font-size: 1.5rem;
+    }
+    
+    .film_reel_1 img,
+    .film_reel_2 img {
+        width: 50%;
+    }
 }

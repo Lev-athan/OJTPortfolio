@@ -8,6 +8,7 @@
         <link rel="stylesheet" href="styles/main.css">
         <link rel="stylesheet" href="styles/projects.css">
         <link rel="stylesheet" href="styles/elements.css">
+        <link rel="stylesheet" href="styles/animations.css">
         <link rel="stylesheet" href="styles/home.css">
         <link rel="stylesheet" href="styles/about.css">
         <link rel="stylesheet" href="styles/experiences.css">
@@ -49,82 +50,126 @@
         </section>
         <section id="about">
             <div class="about-container">
-                <h1>ABOUT ME</h1>
+                <div class="about-title-wrap appear-on-view">
+                    <hr class="about-title-line-accent">
+                        <h1>ABOUT ME</h1>
+                    <hr class="about-title-line-accent">
+                </div>
+
                 <div class="about-row-1">
                     <div class="profile-picture">
                         <img src="assets/Images/Profile_Pic.png" alt="Profile Picture">
                     </div>
-                    <div class="about-details">
+                    <div class="about-details appear-from-left">
                         <p>Currently a freelance software developer, bringing efficient solutions to life.</p>
 
                         <p>
-                            Highly motivated and detail-oriented information technology student seeking an internship in the technology industry. Eager to apply academic knowledge gained through coursework and academic experience to contribute effectively to software development and technical support with hopes of gaining more experience for further career skill improvements.
+                        Highly motivated and detail-oriented information technology student seeking an internship in the technology industry. Eager to apply academic knowledge gained through coursework and academic experience to contribute effectively to software development and technical support with hopes of gaining more experience for further career skill improvements.
                         </p>
-                        
                     </div>
                 </div>
                 <div class="about-row-2">
-                    <div class="cv-button-wrap">
+                    <div class="cv-button-wrap appear-on-view-top">
                         <a href="assets/Resume_CAAMPUED, JOHN KURT M.pdf" download>
                             <button>
                                 Download my CV
                             </button>
                         </a>
                     </div>
-                    <p>
+                    <p class="appear-on-view-top">
                         John Kurt Caampued | 2025
                     </p>
                 </div>
             </div>
         </section>
+
+        <!-- =============================== -->
+
         <section id="projects">
             <div class="projects-header">
-                <h1 class="projects-title">RECENT PROJECTS</h1>
+                <div class="projects-title-wrap">
+                    <h1 class="projects-title">RECENT PROJECTS</h1>
+
+                    <!-- <div class="black-line appear-on-view"></div> -->
+
+                    <hr class="projects-title-line-accent appear-line-on-view">
+
+                    <!-- <div class="view-all-button-wrap">
+                        <a href="projects.html">
+                            <button> [ View More ]</button>
+                        </a>
+                    </div> -->
+
+                    <a class="view-more-button" href="projects.html">
+                        [ VIEW MORE ]
+                    </a>
+                </div>
                 <p class="projects-text">Explore some of the projects I have worked on.</p>
             </div>
+
             <div class="projects-container">
                 <div class="project-card">
                     <div class="card-image">
                         <img src="assets/Images/Projects/Marungko_mockup.png" alt="Project 1 Screenshot">
                     </div>
-                    <h1>Marungko</h1>
-                    <h3>2025</h3>
-                    <p>ABNKKBSNPLAko (Marungko): A Game-based Marungko Approach To Boost Letter and Sound Recognition among Kindergarten Learners in Lawang Bato Elementary School</p>
+
+                    <div class="project-label">
+                        <h1>Marungko</h1>
+                        <h3>2025</h3>
+                    </div>
+
+                    <p class="project-description">ABNKKBSNPLAko (Marungko): A Game-based Marungko Approach To Boost Letter and Sound Recognition among Kindergarten Learners in Lawang Bato Elementary School</p>
                 </div>
+
                 <div class="project-card">
                     <div class="card-image">
                         <img src="assets/Images/Projects/Ka-alalay_mockup.png" alt="Project 1 Screenshot">
                     </div>
-                    <h1>Ka-Alalay</h1>
-                    <h3>2025</h3>
-                    <p>An Android-Based Accessibility Support Management System for Mobility-Impaired Individuals of Life Haven Center For Independent Living of Valenzuela City</p>
+
+                    <div class="project-label">
+                        <h1>Ka-alalay</h1>
+                        <h3>2025</h3>
+                    </div>
+
+                    <p class="project-description">An Android-Based Accessibility Support Management System for Mobility-Impaired Individuals of Life Haven Center For Independent Living of Valenzuela City</p>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-image">
+                        <img src="assets/Images/Projects/Ka-alalay_mockup.png" alt="Project 1 Screenshot">
+                    </div>
+
+                    <div class="project-label">
+                        <h1>Ka-alalay</h1>
+                        <h3>2025</h3>
+                    </div>
+
+                    <p class="project-description">An Android-Based Accessibility Support Management System for Mobility-Impaired Individuals of Life Haven Center For Independent Living of Valenzuela City</p>
                 </div>
             </div>
-            <div class="view-all-button-wrap">
-                <a href="projects.html">
-                    <button>
-                        View More
-                    </button>
-                </a>
-            </div>
+            
         </section>
+
+        <!-- =============================== -->
+
+
         <section id="experiences">
-            <div class="reel-container">
+            <div id="reel-film" class="reel-container">
                 <div class="reel-wrap">
                     <div class="reel-image">
                         <img src="assets/Images/Vintage_Reel.webp" alt="Reel Image">
                     </div>
                     <div class="reel-text">
-                        <h1>READY TO GO</h1>
-                        <h1>BACK IN TIME?</h1>
+                        <h1>LET'S GO</h1>
+                        <h1>BACK IN TIME</h1>
 
                     </div>
                 </div>
-                <div class="reel-spacer"></div> <!-- Add this spacer -->
+                <div class="reel-spacer"></div>
             </div>
-            <div class="ojt-details">
+            <div id="ojt-details" class="ojt-details">
                 <div class="ojt-title">
-                    <h1 id="company-name">BAGBAGUIN ELITE SUPER TRADING CORP.</h1>
+                    <h1>BAGBAGUIN ELITE SUPER TRADING CORP.</h1>
                     <h1>2025</h1>
                 </div>
                 <div class="ojt-description">
@@ -134,25 +179,25 @@
                 </div>
             </div>
             <div>
-                <div class="text-detail-1">
+                <div class="text-detail-1 slow-appear-on-view-top">
                     <h3>JOHN KURT as a</h3>
                     <h1>IT INTERN</h1>
                 </div>
                 <div class="parallax-container">
                     <div class="film-reels-wrapper">
                         <div class="film_reel film_reel_1">
-                            <img src="assets/Images/Reels/WEBP/row_1_reel_1.webp" alt="Reel Image">
-                            <img src="assets/Images/Reels/WEBP/row_1_reel_2.webp" alt="Reel Image">
-                            <img src="assets/Images/Reels/WEBP/row_1_reel_3.webp" alt="Reel Image">
-                            <img src="assets/Images/Reels/WEBP/row_1_reel_4.webp" alt="Reel Image">
-                            <img src="assets/Images/Reels/WEBP/row_1_reel_5.webp" alt="Reel Image">
+                            <img src="assets/Images/Reels/WEBP/rescaled_images/row_1_reel_1.webp" alt="Reel Image">
+                            <img src="assets/Images/Reels/WEBP/rescaled_images/row_1_reel_2.webp" alt="Reel Image">
+                            <img src="assets/Images/Reels/WEBP/rescaled_images/row_1_reel_3.webp" alt="Reel Image">
+                            <img src="assets/Images/Reels/WEBP/rescaled_images/row_1_reel_4.webp" alt="Reel Image">
+                            <img src="assets/Images/Reels/WEBP/rescaled_images/row_1_reel_5.webp" alt="Reel Image">
                         </div>
                         <div class="film_reel film_reel_2">
-                            <img src="assets/Images/Reels/WEBP/row_2_reel_1.webp" alt="Reel Image">
-                            <img src="assets/Images/Reels/WEBP/row_2_reel_2.webp" alt="Reel Image">
-                            <img src="assets/Images/Reels/WEBP/row_2_reel_3.webp" alt="Reel Image">
-                            <img src="assets/Images/Reels/WEBP/row_2_reel_4.webp" alt="Reel Image">
-                            <img src="assets/Images/Reels/WEBP/row_2_reel_5.webp" alt="Reel Image">
+                            <img src="assets/Images/Reels/WEBP/rescaled_images/row_2_reel_1.webp" alt="Reel Image">
+                            <img src="assets/Images/Reels/WEBP/rescaled_images/row_2_reel_2.webp" alt="Reel Image">
+                            <img src="assets/Images/Reels/WEBP/rescaled_images/row_2_reel_3.webp" alt="Reel Image">
+                            <img src="assets/Images/Reels/WEBP/rescaled_images/row_2_reel_4.webp" alt="Reel Image">
+                            <img src="assets/Images/Reels/WEBP/rescaled_images/row_2_reel_5.webp" alt="Reel Image">
                         </div>
                     </div>
                     <div class="text-detail-2">
@@ -175,7 +220,7 @@
             
         </section>
         <section id="tasks">
-            <div class="camera-container">
+            <div id="camera" class="camera-container">
                 <div class="camera-image">
                     <div class="camera-wrap">
                         <img src="assets/Images/Vintage_Camera.webp" alt="Camera Image">
@@ -185,7 +230,7 @@
                     </div>
                 </div>
             </div>
-            <div class="tasks-details">
+            <div id="task-details" class="tasks-details">
                 <div class="tasks-header">
                     <h1>TASKS</h1>
                     <p>
@@ -237,6 +282,7 @@
         <script src="scripts/reel.js"></script>
         <script src="scripts/camera.js"></script>
         <script src="scripts/fade_transition.js"></script>
+        <script src="scripts/animations.js"></script>
 
         <footer id="contact">
             <div class="footer">

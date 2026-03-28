@@ -1,67 +1,58 @@
-// Transition body background as you scroll through sections
-window.addEventListener('scroll', () => {
-  const homeSection = document.getElementById('home');
-  const aboutSection = document.getElementById('about');
-  const projectsSection = document.getElementById('projects');
 
-  if (!homeSection || !aboutSection || !projectsSection) return;
+// window.addEventListener('scroll', () => {
+//     // 1. Define your sections and their target colors
+//     const sections = [
+//         { id: 'home', color: { r: 232, g: 232, b: 232 } },      // Light
+//         { id: 'about', color: { r: 0, g: 0, b: 0 } },           // Dark
+//         { id: 'projects', color: { r: 232, g: 232, b: 232 } },   // Light
+//         { id: 'reel-film', color: { r: 0, g: 0, b: 0 } },    // Dark (Reel Container)
+//         { id: 'ojt-details', color: { r: 232, g: 232, b: 232 } }, // Light (OJT Details)
+//         { id: 'camera', color: { r: 0, g: 0, b: 0 } },          // Dark (Camera Container)
+//         { id: 'task-details', color: { r: 232, g: 232, b: 232 } }, // Light (Task Details)
+//         { id: 'contact', color: { r: 0, g: 0, b: 0 } }          // Dark (Footer)
+//     ];
 
-  const homeBottom = homeSection.offsetTop + homeSection.offsetHeight;
-  const aboutTop = aboutSection.offsetTop;
-  const aboutBottom = aboutTop + aboutSection.offsetHeight;
-  const projectsTop = projectsSection.offsetTop;
-  const projectsBottom = projectsTop + projectsSection.offsetHeight;
-  const scrollY = window.scrollY + window.innerHeight / 1.25;
+//     const scrollY = window.scrollY + window.innerHeight / 8; // Middle of screen trigger
 
-  const lightColor = { r: 232, g: 232, b: 232 }; // #E8E8E8
-  const darkColor = { r: 0, g: 0, b: 0 };         // #000000
+//     console.log("ScrollY: ", window.scrollY, "innerHeight: ",window.innerHeight);
+//     let r, g, b;
 
-  let r, g, b;
+//     // 2. Find which two sections we are currently between
+//     for (let i = 0; i < sections.length - 1; i++) {
 
-  // Phase 1: Home -> About (light to black) - starts earlier, ends later
-  if (scrollY <= aboutTop + (aboutBottom - aboutTop) * 0.5) {
-    let progress = 0;
-    // Start fading earlier (from middle of home section)
-    const fadeStart = homeBottom - (homeSection.offsetHeight * 0.25);
-    // End fading later (halfway into about section)
-    const fadeEnd = aboutTop + (aboutBottom - aboutTop) * 0.5;
-    
-    if (scrollY > fadeStart) {
-      progress = Math.min((scrollY - fadeStart) / (fadeEnd - fadeStart), 1);
-      console.log("Phase 1 - Progress:", progress);
-    }
-    r = Math.round(lightColor.r + (darkColor.r - lightColor.r) * progress);
-    g = Math.round(lightColor.g + (darkColor.g - lightColor.g) * progress);
-    b = Math.round(lightColor.b + (darkColor.b - lightColor.b) * progress);
-  }
-  // Phase 2: Inside About section (stay black)
-  else if (scrollY > aboutTop + (aboutBottom - aboutTop) * 0.5 && scrollY <= aboutBottom - (aboutBottom - aboutTop) * 0.25) {
-    r = darkColor.r;
-    g = darkColor.g;
-    b = darkColor.b;
-  }
-  // Phase 3: About -> Projects (black to light) - starts earlier, ends later
-  else if (scrollY > aboutBottom - (aboutBottom - aboutTop) * 0.25 && scrollY <= projectsTop + (projectsBottom - projectsTop) * 0.5) {
-    // Start fading earlier (from 75% of about section)
-    const fadeStart = aboutBottom - (aboutBottom - aboutTop) *.75;
-    // End fading later (halfway into projects section)
-    const fadeEnd = projectsTop + (projectsBottom - projectsTop) * 0.75;
-    
-    let progress = Math.min((scrollY - fadeStart) / (fadeEnd - fadeStart), 1);
-    r = Math.round(darkColor.r + (lightColor.r - darkColor.r) * progress);
-    g = Math.round(darkColor.g + (lightColor.g - darkColor.g) * progress);
-    b = Math.round(darkColor.b + (lightColor.b - darkColor.b) * progress);
+//         const current = document.getElementById(sections[i].id);
+//         const next = document.getElementById(sections[i+1].id);
 
-    console.log("Phase 3 - Progress:", progress);
-  }
-  // Phase 4: Projects and beyond (stay light)
-  else {
-    r = lightColor.r;
-    g = lightColor.g;
-    b = lightColor.b;
-  }
+//         console.log(`Checking between ${sections[i].id} and ${sections[i+1].id}`);
 
-  console.log("ScrollY:", scrollY);
+//         if (!current || !next) continue;
 
-  document.body.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
-});
+//         const startPos = current.offsetTop;
+//         const endPos = next.offsetTop;
+
+//         if (scrollY >= startPos && scrollY <= endPos) {
+//           console.log("fading..");
+//             // Calculate progress (0 to 1) between these two specific sections
+//             const progress = (scrollY - startPos) / (endPos - startPos);
+            
+//             const startCol = sections[i].color;
+//             const endCol = sections[i+1].color;
+
+//             // Interpolate colors
+//             r = Math.round(startCol.r + (endCol.r - startCol.r) * progress);
+//             g = Math.round(startCol.g + (endCol.g - startCol.g) * progress);
+//             b = Math.round(startCol.b + (endCol.b - startCol.b) * progress);
+            
+//             break; 
+//         }
+//     }
+
+//     // 3. Fallbacks for start and end of page
+//     if (!r && scrollY < document.getElementById(sections[0].id).offsetTop) {
+//         ({r, g, b} = sections[0].color);
+//     } else if (!r) {
+//         ({r, g, b} = sections[sections.length - 1].color);
+//     }
+
+//     document.body.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
+// });

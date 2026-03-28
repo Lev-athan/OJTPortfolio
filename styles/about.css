@@ -1,7 +1,7 @@
 .about-container{
     background-color: #000000;
     padding: 4rem 6rem;
-    height: 125vh;
+    height: 140vh;
 
     display: flex;
     flex-direction: column;
@@ -9,13 +9,26 @@
     align-items: center;
 }
 
+.about-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+}
+
 .about-container h1 {
     font-size: 2rem;
-    letter-spacing: 2px;
+    letter-spacing: 7.5px;
     font-weight: normal;
-    margin-bottom: 1rem;
+    margin: 0;
     text-align: center;
     color: #ffffff;
+}
+
+.about-title-line-accent {
+    flex: 1;
+    height: .5px;
+    background-color: #ffffff;
 }
 
 .about-container p {
@@ -28,7 +41,6 @@
     display: flex;
     flex-direction: row;
     align-items: center;
-    margin-bottom: 4rem;
 }
 
 .about-details {
@@ -37,8 +49,8 @@
 }
 
 .about-details p {
-    font-size: 1.25rem;
-    letter-spacing: 3.5px;
+    font-size: 1rem;
+    letter-spacing: 2px;
     font-weight: normal;
     margin-bottom: 1rem;
     color: #ffffff;
@@ -47,14 +59,14 @@
 .profile-picture {
     width: 250px;
     height: 250px;
-    border-radius: 25%;
+    border-radius: 10%;
     object-fit: cover;
 }
 
 .profile-picture img {
     width: 100%;
     height: 100%;
-    border-radius: 25%;
+    border-radius: 10%;
 }
 
 .about-row-2 {
@@ -66,7 +78,7 @@
 }
 
 .about-row-2 p {
-    font-size: 1.25rem;
+    font-size: 1rem;
     letter-spacing: 3.5px;
     font-weight: normal;
     color: #ffffff;
@@ -85,7 +97,7 @@
     color: #FFFFFF;
     font-family: 'Times New Roman';
     letter-spacing: 3.5px;
-    font-size: 1.1rem;
+    font-size: 1rem;
     cursor: pointer;
     transition: background 0.2s, color 0.2s;
     text-decoration: none;
@@ -94,4 +106,85 @@
 .cv-button-wrap button:hover {
     background: #FFFFFF;
     color: #000000;
+}
+
+/* ========== RESPONSIVE ABOUT ========== */
+
+@media screen and (max-width: 1024px) {
+    .about-container {
+        padding: 3rem 4rem;
+        height: auto;
+        min-height: 100vh;
+    }
+    
+    .profile-picture {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .about-container {
+        padding: 3rem 2rem;
+    }
+    
+    .about-container h1 {
+        font-size: 1.75rem;
+    }
+    
+    .about-row-1 {
+        flex-direction: column;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    
+    .about-details {
+        padding-left: 0;
+        padding-top: 1.5rem;
+    }
+    
+    .about-details p {
+        font-size: 1.1rem;
+        letter-spacing: 2px;
+    }
+    
+    .profile-picture {
+        width: 180px;
+        height: 180px;
+    }
+    
+    .about-row-2 {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+    
+    .about-row-2 p {
+        font-size: 1.1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .about-container {
+        padding: 2rem 1.5rem;
+    }
+    
+    .about-container h1 {
+        font-size: 1.5rem;
+    }
+    
+    .about-details p {
+        font-size: 1rem;
+        letter-spacing: 1.5px;
+    }
+    
+    .profile-picture {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .cv-button-wrap button {
+        padding: 0.6rem 1.5rem;
+        font-size: 1rem;
+    }
 }

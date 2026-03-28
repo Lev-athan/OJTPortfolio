@@ -60,7 +60,7 @@
 }
 
 .footer {
-    height: 65vh; /* Adjust height as needed */
+    height: 85vh; /* Adjust height as needed */
     background-color: #000000; /* Light gray background */
     display: flex;
     flex-direction: column;
@@ -88,7 +88,7 @@
     color: #ffffff; /* Dark text color */
     font-size: 2rem; /* Large font size */
     font-weight: normal;
-    letter-spacing: 5px;
+    letter-spacing: 7.5px;
     margin: 0;
 }
 
@@ -96,7 +96,7 @@
     color: #ffffff; /* Dark text color */
     font-size: 1rem; /* Large font size */
     font-weight: normal;
-    letter-spacing: 5px;
+    letter-spacing: 2px;
     margin: 15px 0;
 }
 
@@ -112,7 +112,7 @@
 
 .footer-tagline p {
     color: #ffffff; /* Dark text color */
-    font-size: 1.2rem; /* Medium font size */
+    font-size: 1rem; /* Medium font size */
     font-weight: normal;
     letter-spacing: 2px;
     margin: 0;
@@ -120,7 +120,7 @@
 
 .portfolio-time p{
     color: #ffffff; /* Dark text color */
-    font-size: 1.2rem; /* Small font size */
+    font-size: 1rem; /* Small font size */
     font-weight: normal;
     letter-spacing: 2px;
 }
@@ -148,7 +148,7 @@
     text-decoration: none;
     color: #ffffff;
     /* 1.2rem is roughly 19px-20px. Adjust as needed. */
-    font-size: 1.2rem; 
+    font-size: 1rem; 
     /* Optional: helps make the text more readable */
     font-weight: 500; 
     letter-spacing: 2px;
@@ -171,4 +171,108 @@
 .icon-container img:hover {
     opacity: 0.7;
     transform: translateY(-10px);
+}
+
+/* ========== RESPONSIVE NAVBAR & FOOTER ========== */
+
+@media screen and (max-width: 1024px) {
+    .navbar {
+        padding: 1.5rem 2rem;
+    }
+    
+    .navbar li:not(:last-child)::after {
+        margin: 0 15px;
+    }
+    
+    .footer {
+        height: auto;
+        padding: 4rem 3rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        padding: 1rem 1.5rem;
+    }
+    
+    .nav-brand {
+        font-size: 0.9rem;
+    }
+    
+    .navbar a {
+        font-size: 1rem;
+    }
+    
+    .navbar li:not(:last-child)::after {
+        margin: 0 10px;
+    }
+    
+    .footer {
+        height: auto;
+        padding: 3rem 2rem;
+        margin-top: 50px;
+    }
+    
+    .footer-header {
+        flex-direction: column;
+        gap: 2rem;
+        text-align: center;
+    }
+    
+    .footer-title h1 {
+        font-size: 1.5rem;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+    
+    .social-media-icons li:not(:last-child)::after {
+        margin: 0 15px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .navbar li:not(:last-child)::after {
+        margin: 0 8px;
+    }
+    
+    .navbar a {
+        font-size: 0.85rem;
+    }
+    
+    .footer-title h1 {
+        font-size: 1.25rem;
+        letter-spacing: 3px;
+    }
+    
+    .footer-tagline p,
+    .portfolio-time p,
+    .social-media-icons a {
+        font-size: 1rem;
+    }
+    
+    .social-media-icons ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+    
+    .social-media-icons li:not(:last-child)::after {
+        display: none;
+    }
+    
+    .social-media-icons li {
+        margin: 0.25rem 0.5rem;
+    }
 }
