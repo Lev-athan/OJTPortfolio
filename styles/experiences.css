@@ -434,9 +434,14 @@
     .film_reel_2 img {
         width: 40%;
     }
+
+    .background_reel img {
+        width: 45%;
+        /* opacity: 0.3; */
+    }
     
     .parallax-container {
-        min-height: 150vh;
+        min-height: 80vh;
     }
     
     .camera-container {
@@ -462,6 +467,10 @@
     
     .reel-container {
         padding: 1.5rem;
+    }
+
+    .reel-wrap {
+        padding-top: 20vh;    /* Increased padding for mobile */
     }
     
     .reel-image {
@@ -489,6 +498,6 @@
     
     .film_reel_1 img,
     .film_reel_2 img {
-        width: 50%;
+        width: 30%;
     }
 }

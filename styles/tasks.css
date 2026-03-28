@@ -17,6 +17,7 @@
     align-self: flex-start; /* Prevents the div from stretching to 300vh */
     height: auto;           /* Or set a specific height like 50vh */
     
+    
     /* Ensure the wrap behaves like a row for its own content */
     display: flex;
     flex-direction: column;
@@ -132,8 +133,30 @@
 
 /* ------------------------- */
 
+.tasks-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: auto;
+}
+
+.task-header-section-1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    padding: 5rem 0 0 0;
+}
+
 .tasks-header {
-    padding: 7rem 5rem 3rem 5rem;
+    width: 50%;
+    height: 75vh;
+    padding: 5rem 5rem 3rem 5rem;
+    box-sizing: border-box;
     font-size: 1.25rem;
     line-height: 1.6;
     color: #333333;
@@ -166,7 +189,18 @@
     align-items: center;
     margin-bottom: 2rem;
 
-    width: 100%;
+    width: 50%;
+    height: 100%;
+}
+
+.polaroid-row-1-wrap {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    width: 5px;
 }
 
 .polaroid-container-row-2 {
@@ -180,32 +214,29 @@
 }
 
 .polaroid-card {
+    position: absolute;
+    left: calc(50% + ((var(--index) - 2) * 125px));
+    transform: translateX(-50%) rotateZ(var(--degree));
+
+    transition: transform 0.3s ease;
+
     background-color: #ffffff;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    border-radius: 2.5px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    border-radius: .5rem;
     width: auto;
-    margin: 1rem;
-    padding: 1rem;
+    min-height: 42.5vh;
     text-align: center;
 }
 
-.polaroid-text {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    height: auto;
+.polaroid-card:hover {
+    z-index: 10;
+    transform: scale(1.05) translateX(-50%) rotateZ(var(--degree));
 }
 
-.polaroid-text h3 {
-    width: 20vw;
-
-    font-size: 1rem;
-    letter-spacing: 2px;
-    font-weight: normal;
-    padding: 1rem 0;
-    color: #333333;
+.polaroid-image-wrap{
+    padding: 2rem 1rem 1rem 1rem;
+    box-shadow: inset 0 -4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 0.5rem 0.5rem 0 0;
 }
 
 .polaroid-image {
@@ -221,6 +252,26 @@
 .polaroid-image-3 {
     width: auto;
     height: 50vh;
+}
+
+.polaroid-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 4rem;
+}
+
+.polaroid-text h3 {
+    width: 20vw;
+
+    font-size: 1rem;
+    letter-spacing: 2px;
+    font-weight: normal;
+    padding: 1.5rem 0;
+    color: #333333;
+    margin: 0;
 }
 
 /* ========== RESPONSIVE TASKS ========== */
@@ -308,7 +359,12 @@
 
 @media screen and (max-width: 480px) {
     .camera-container {
+        height: 100vh;
         padding: 1.5rem;
+    }
+
+    .camera-wrap {
+        padding-top: 20vh;    /* Increased padding for mobile */
     }
     
     .camera-image img {
